@@ -30,6 +30,9 @@ def init_db():
         conn.commit()
 
 
+init_db()
+
+
 @app.route("/")
 def index():
     return send_from_directory(".", "index.html")
